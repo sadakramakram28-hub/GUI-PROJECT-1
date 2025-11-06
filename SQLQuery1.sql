@@ -1,0 +1,6 @@
+SELECT TOP (1000) [ID]
+      ,[Name]
+      ,[Age]
+      ,[City]
+      ,[Blood Group]
+  FROM [MOHAMMADAKRAMDB].[dbo].[Profile-1]
